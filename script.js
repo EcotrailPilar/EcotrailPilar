@@ -43,7 +43,41 @@
         c.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();load();}});
     });
 
-    // Promos por tiempo limitado: cuenta regresiva y ocultado automático al vencer (fecha en window.PROMO_FIN)
+    // Clics a WhatsApp → GA4: evento "click_whatsapp" con la página y el lugar del botón (para saber qué genera consultas)
+    function origenWA(a){
+        if(a.closest('header')) return 'header';
+        if(a.classList.contains('fab-wa')) return 'flotante';
+        var zonas=[['.hero','hero'],['.pdp','ficha'],['.card','card_modelo'],['.faq','faq'],['.cta-final','cierre'],['footer','footer']];
+        for(var i=0;i<zonas.length;i++){ if(a.closest(zonas[i][0])) return zonas[i][1]; }
+        return 'otro';
+    }
+    document.querySelectorAll('a[href*="wa.me/"]').forEach(function(a){a.addEventListener('click',function(){
+        if(typeof gtag==='function') gtag('event','click_whatsapp',{origen:origenWA(a),pagina:location.pathname,transport_type:'beacon'});
+    });});
+
+    // Botón de arrepentimiento: arma el pedido y lo abre en WhatsApp o en el mail (el sitio no guarda datos)
+    var fa=document.getElementById('form-arrep');
+    if(fa){
+        fa.addEventListener('submit',function(e){
+            e.preventDefault();
+            var malos=[].filter.call(fa.querySelectorAll('[required]'),function(c){ var ok=c.value.trim()!==''; c.setAttribute('aria-invalid',ok?'false':'true'); return !ok; });
+            if(malos.length){ malos[0].focus(); return; }
+            var d=new FormData(fa), l=['Hola EcotrailPilar. Quiero arrepentirme de mi compra y revocarla (botón de arrepentimiento).',
+                'Nombre: '+d.get('nombre'), 'Contacto: '+d.get('contacto'), 'Producto: '+d.get('producto'), 'Dónde lo compré: '+d.get('canal')];
+            if(d.get('fecha')) l.push('Fecha de compra o entrega: '+d.get('fecha').split('-').reverse().join('/'));
+            if((d.get('comentario')||'').trim()) l.push('Comentario: '+d.get('comentario').trim());
+            l.push('Por favor, envíenme el código de revocación.');
+            var txt=l.join('\n'), via=(e.submitter&&e.submitter.value)||'wa';
+            if(via==='mail') location.href='mailto:cmvmicrologistica@gmail.com?subject='+encodeURIComponent('Botón de arrepentimiento: revocación de compra')+'&body='+encodeURIComponent(txt);
+            else window.open('https://wa.me/5491159484880?text='+encodeURIComponent(txt),'_blank','noopener');
+            document.getElementById('arrep-ok').hidden=false;
+        });
+    }
+
+    // Promos por tiempo limitado (hoy no hay ninguna activa). Para activar una, poner en el <head>:
+    // <script>window.PROMO_FIN='AAAA-MM-DDT23:59:59-03:00';if(Date.now()<Date.parse(window.PROMO_FIN))document.documentElement.classList.add('promo-on');</script>
+    // y marcar con data-promo lo que se ve solo durante la promo (y con promo-off lo que se esconde mientras dura).
+    // Al terminar, borrar ese marcado: el HTML lo leen Google y ChatGPT aunque el visitante no lo vea.
     var fin=Date.parse(window.PROMO_FIN||''), relojes=document.querySelectorAll('[data-countdown]');
     if(fin && document.documentElement.classList.contains('promo-on')){
         var tic=function(){

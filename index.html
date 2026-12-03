@@ -9,8 +9,7 @@
         gtag('js', new Date());
         gtag('config', 'G-WB73V3SQ96');
     </script>
-    <!-- PROMOS por tiempo limitado: todo lo marcado con data-promo se ve solo hasta PROMO_FIN (hora Argentina) y se oculta solo al vencer. -->
-    <script>window.PROMO_FIN='2026-11-22T23:59:59-03:00';if(Date.now()<Date.parse(window.PROMO_FIN))document.documentElement.classList.add('promo-on');</script>
+    <script>document.documentElement.classList.add('js')</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Trailer para Bicicleta Reforzado | EcotrailPilar | Industria Argentina</title>
@@ -24,19 +23,24 @@
     <meta property="og:type" content="website">
     <meta property="og:title" content="Trailer para Bicicleta Reforzado | EcotrailPilar">
     <meta property="og:description" content="Tráileres de carga reforzados, 80kg, industria argentina. Enganche universal. Envío gratis en CABA y GBA.">
-    <meta property="og:image" content="https://ecotrailpilar.com/assets/images/tetp.webp">
+    <meta property="og:image" content="https://ecotrailpilar.com/assets/images/og-home.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Trailer para bicicleta EcotrailPilar enganchado a una bici">
     <meta property="og:url" content="https://ecotrailpilar.com/">
     <meta property="og:site_name" content="EcotrailPilar">
+    <meta property="og:locale" content="es_AR">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Trailer para Bicicleta Reforzado | EcotrailPilar">
     <meta name="twitter:description" content="Tráileres de carga reforzados, 80kg, industria argentina. Envío gratis en CABA y GBA.">
-    <meta name="twitter:image" content="https://ecotrailpilar.com/assets/images/tetp.webp">
+    <meta name="twitter:image" content="https://ecotrailpilar.com/assets/images/og-home.jpg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
-    <link rel="preload" as="image" href="assets/images/tetp.webp" fetchpriority="high">
+    <link rel="preload" as="image" href="/assets/images/tetp.webp" imagesrcset="/assets/images/tetp-small.webp 600w, /assets/images/tetp-medium.webp 900w, /assets/images/tetp.webp 1000w" imagesizes="(max-width:820px) 100vw, 560px" fetchpriority="high">
 
-    <link rel="stylesheet" href="styles.css?v=20261118">
+    <link rel="stylesheet" href="/styles.css?v=20261202">
 </head>
 <body>
     <a href="#modelos" class="skip-link">Saltar a los modelos</a>
@@ -44,8 +48,7 @@
     <header id="hdr">
         <div class="container header-row">
             <a href="/" class="logo" aria-label="EcotrailPilar — Inicio">
-                <img src="assets/images/logo.webp" alt="EcotrailPilar" height="34"
-                     onerror="this.style.display='none';this.insertAdjacentHTML('afterend','<span class=&quot;logo-fallback&quot;>Ecotrail<b>Pilar</b></span>')">
+                <img src="/assets/images/logo-128.webp" alt="" width="40" height="40"><span class="logo-word">Ecotrail<b>Pilar</b></span>
             </a>
             <nav class="nav" id="nav" aria-label="Navegación principal">
                 <a href="#modelos">Modelos</a>
@@ -59,7 +62,7 @@
                 <svg viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.515 5.26l-.999 3.648 3.736-.979zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
                 Consultar
             </a>
-            <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false">
+            <button class="burger" id="burger" aria-label="Abrir menú" aria-controls="nav" aria-expanded="false">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
             </button>
         </div>
@@ -73,7 +76,6 @@
                     <h1><span class="hero-tag">Trailers para bicicleta · 100% Industria Argentina</span>Convertí tu bici en un <em>utilitario de carga.</em></h1>
                     <p class="hero-sub">Tráileres reforzados, fabricados y soldados en Pilar. Para reparto urbano, pesca, camping y mudanzas. Sin patente, sin nafta, sin seguro.</p>
                     <div class="hero-strip">
-                        <a class="pill pill--promo" href="#promos" data-promo><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.4 11.6l-9-9A2 2 0 0011 2H4a2 2 0 00-2 2v7c0 .6.2 1.1.6 1.4l9 9a2 2 0 002.8 0l7-7a2 2 0 000-2.8zM6.5 8A1.5 1.5 0 116.5 5a1.5 1.5 0 010 3z"/></svg> 30% OFF en 2 modelos · hasta el domingo</a>
                         <span class="pill pill--free">
                             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 4h13v10H3z" opacity=".0"/><path d="M16 8h3l3 3v3h-2a2 2 0 11-4 0H10a2 2 0 11-4 0H4V6a2 2 0 012-2h10v4zm0 2v2h4l-2-2h-2zM8 14a1 1 0 100 2 1 1 0 000-2zm10 0a1 1 0 100 2 1 1 0 000-2z"/></svg>
                             Envío gratis CABA y GBA
@@ -111,62 +113,6 @@
             </div>
         </section>
 
-        <!-- PROMOS POR TIEMPO LIMITADO: visible solo hasta PROMO_FIN (ver <head>); al vencer se oculta sola -->
-        <section id="promos" class="section promos" data-promo aria-labelledby="promos-titulo">
-            <div class="container">
-                <div class="section-head">
-                    <span class="eyebrow">Promo por tiempo limitado</span>
-                    <h2 id="promos-titulo">30% OFF en el Clásico y el Urbano Playo</h2>
-                    <p>Despacho sin demora. Reservá el tuyo por WhatsApp y te queda el precio de promo.</p>
-                    <p class="promo-clock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Hasta el domingo 22/11 a las 23:59 <span data-countdown></span></p>
-                </div>
-                <div class="promo-grid">
-                    <article class="card promo-card">
-                        <div class="tag-top tag-promo">−30%</div>
-                        <a class="card-img" href="/trailer-bicicleta-modelo-clasico.html"><img srcset="assets/images/clasico-800.webp 800w, assets/images/clasico.webp 1600w" sizes="(max-width: 700px) 92vw, 420px" src="assets/images/clasico.webp" alt="Tráiler bicicleta Modelo Clásico EcotrailPilar con 30% OFF" loading="lazy" width="400" height="300"></a>
-                        <div class="card-body">
-                            <div class="card-use">Trabajo diario · el más vendido</div>
-                            <h3><a href="/trailer-bicicleta-modelo-clasico.html">Modelo Clásico</a></h3>
-                            <div class="promo-price"><s>$504.000</s><b>$352.800</b><span class="promo-save">Ahorrás $151.200</span></div>
-                            <ul class="card-specs">
-                                <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Caja de 80×60×30 cm · chasis reforzado 20×20 mm</li>
-                                <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> 80 kg de carga · ruedas 20" selladas</li>
-                                <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Despacho sin demora</li>
-                            </ul>
-                            <div class="card-actions">
-                                <a class="btn btn--wa" data-promo-cta="clasico_home" target="_blank" rel="noopener" href="https://wa.me/5491159484880?text=Hola%20EcotrailPilar%2C%20quiero%20reservar%20el%20MODELO%20CL%C3%81SICO%20con%2030%25%20OFF%20%28%24352.800%29%20que%20vi%20en%20la%20web.">
-                                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.515 5.26l-.999 3.648 3.736-.979z"/></svg>
-                                    Reservar por WhatsApp
-                                </a>
-                                <a class="link-buy" href="/trailer-bicicleta-modelo-clasico.html">Ver ficha completa →</a>
-                            </div>
-                        </div>
-                    </article>
-                    <article class="card promo-card">
-                        <div class="tag-top tag-promo">−30%</div>
-                        <a class="card-img" href="/trailer-bicicleta-urbano-playo.html"><img srcset="assets/images/playo-800.webp 800w, assets/images/playo.webp 1280w" sizes="(max-width: 700px) 92vw, 420px" src="assets/images/playo.webp" alt="Tráiler bicicleta Urbano Playo EcotrailPilar con 30% OFF" loading="lazy" width="400" height="300"></a>
-                        <div class="card-body">
-                            <div class="card-use">Base plana · cargas grandes</div>
-                            <h3><a href="/trailer-bicicleta-urbano-playo.html">Urbano Playo</a></h3>
-                            <div class="promo-price"><s>$387.000</s><b>$270.900</b><span class="promo-save">Ahorrás $116.100</span></div>
-                            <ul class="card-specs">
-                                <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Base plana libre para cargas irregulares</li>
-                                <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Centro de gravedad ultra bajo · 80 kg</li>
-                                <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Despacho sin demora</li>
-                            </ul>
-                            <div class="card-actions">
-                                <a class="btn btn--wa" data-promo-cta="playo_home" target="_blank" rel="noopener" href="https://wa.me/5491159484880?text=Hola%20EcotrailPilar%2C%20quiero%20reservar%20el%20URBANO%20PLAYO%20con%2030%25%20OFF%20%28%24270.900%29%20que%20vi%20en%20la%20web.">
-                                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.515 5.26l-.999 3.648 3.736-.979z"/></svg>
-                                    Reservar por WhatsApp
-                                </a>
-                                <a class="link-buy" href="/trailer-bicicleta-urbano-playo.html">Ver ficha completa →</a>
-                            </div>
-                        </div>
-                    </article>
-                </div>
-                <p class="promo-fine">Promo válida del 18/11 al 22/11/2026 a las 23:59 (hora Argentina). Precio de promo con pago solo por transferencia; el envío se cotiza aparte según tu zona.</p>
-            </div>
-        </section>
 
         <!-- MODELOS -->
         <section id="modelos" class="section section--alt">
@@ -182,24 +128,18 @@
                     <!-- Clásico (best seller, va primero) -->
                     <article class="card reveal">
                         <div class="tag-top tag-best">★ El más vendido</div>
-                        <a class="tag-top tag-promo tag-top--right" href="#promos" data-promo>−30% promo</a>
-                        <div class="card-img"><img srcset="assets/images/clasico-800.webp 800w, assets/images/clasico.webp 1600w" sizes="(max-width: 700px) 92vw, 380px" src="assets/images/clasico.webp" alt="Tráiler bicicleta Modelo Clásico EcotrailPilar" loading="lazy" width="400" height="300"></div>
+                        <div class="card-img"><img srcset="assets/images/clasico-800.webp 800w, assets/images/clasico-1200.webp 1200w, assets/images/clasico.webp 1600w" sizes="(max-width: 700px) 92vw, 380px" src="assets/images/clasico.webp" alt="Tráiler bicicleta Modelo Clásico EcotrailPilar" loading="lazy" width="400" height="300"></div>
                         <div class="card-body">
                             <div class="card-use">Trabajo diario</div>
                             <h3><a href="/trailer-bicicleta-modelo-clasico.html">Modelo Clásico</a></h3>
-                            <div class="card-price promo-off">$504.000</div>
-                            <div class="promo-price" data-promo><s>$504.000</s><b>$352.800</b></div>
+                            <div class="card-price">$504.000</div>
                             <ul class="card-specs">
                                 <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> El original, el más probado y perfeccionado</li>
                                 <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Chasis reforzado 20×20 mm para uso intensivo</li>
                                 <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> 80×60×30 cm · ruedas 20" selladas</li>
                             </ul>
                             <div class="card-actions">
-                                <a class="btn btn--wa" data-promo data-promo-cta="clasico_card" target="_blank" rel="noopener" href="https://wa.me/5491159484880?text=Hola%20EcotrailPilar%2C%20quiero%20reservar%20el%20MODELO%20CL%C3%81SICO%20con%2030%25%20OFF%20%28%24352.800%29%20que%20vi%20en%20la%20web.">
-                                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.515 5.26l-.999 3.648 3.736-.979z"/></svg>
-                                    Reservar con 30% OFF
-                                </a>
-                                <a class="btn btn--wa promo-off" target="_blank" rel="noopener" href="https://wa.me/5491159484880?text=Hola%20EcotrailPilar%2C%20me%20interesa%20el%20MODELO%20CL%C3%81SICO%20(%24504.000).%20%C2%BFMe%20asesoran%3F">
+                                <a class="btn btn--wa" target="_blank" rel="noopener" href="https://wa.me/5491159484880?text=Hola%20EcotrailPilar%2C%20me%20interesa%20el%20MODELO%20CL%C3%81SICO%20(%24504.000).%20%C2%BFMe%20asesoran%3F">
                                     <svg viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.515 5.26l-.999 3.648 3.736-.979z"/></svg>
                                     Consultar por WhatsApp
                                 </a>
@@ -254,24 +194,18 @@
 
                     <!-- Urbano Playo -->
                     <article class="card reveal">
-                        <a class="tag-top tag-promo tag-top--right" href="#promos" data-promo>−30% promo</a>
                         <div class="card-img"><img srcset="assets/images/playo-800.webp 800w, assets/images/playo.webp 1280w" sizes="(max-width: 700px) 92vw, 380px" src="assets/images/playo.webp" alt="Tráiler bicicleta Urbano Playo base plana para mudanzas y cajas grandes" loading="lazy" width="400" height="300"></div>
                         <div class="card-body">
                             <div class="card-use">Inicio económico</div>
                             <h3><a href="/trailer-bicicleta-urbano-playo.html">Urbano Playo</a></h3>
-                            <div class="card-price promo-off">$387.000</div>
-                            <div class="promo-price" data-promo><s>$387.000</s><b>$270.900</b></div>
+                            <div class="card-price">$387.000</div>
                             <ul class="card-specs">
                                 <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Base plana libre para cargas irregulares</li>
                                 <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Centro de gravedad ultra bajo</li>
                                 <li><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Ideal para cajas grandes y mudanzas</li>
                             </ul>
                             <div class="card-actions">
-                                <a class="btn btn--wa" data-promo data-promo-cta="playo_card" target="_blank" rel="noopener" href="https://wa.me/5491159484880?text=Hola%20EcotrailPilar%2C%20quiero%20reservar%20el%20URBANO%20PLAYO%20con%2030%25%20OFF%20%28%24270.900%29%20que%20vi%20en%20la%20web.">
-                                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.515 5.26l-.999 3.648 3.736-.979z"/></svg>
-                                    Reservar con 30% OFF
-                                </a>
-                                <a class="btn btn--wa promo-off" target="_blank" rel="noopener" href="https://wa.me/5491159484880?text=Hola%20EcotrailPilar%2C%20me%20interesa%20el%20URBANO%20PLAYO%20(%24387.000).%20%C2%BFMe%20asesoran%3F">
+                                <a class="btn btn--wa" target="_blank" rel="noopener" href="https://wa.me/5491159484880?text=Hola%20EcotrailPilar%2C%20me%20interesa%20el%20URBANO%20PLAYO%20(%24387.000).%20%C2%BFMe%20asesoran%3F">
                                     <svg viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.515 5.26l-.999 3.648 3.736-.979z"/></svg>
                                     Consultar por WhatsApp
                                 </a>
@@ -381,11 +315,11 @@
                 <div class="faq">
                     <details><summary>¿Funciona con cualquier bicicleta?</summary><div class="faq-body">Sí. El enganche universal es compatible con el 99% de las bicis del mercado: rodado 29, single speed, fixie y MTB. El acople se adapta a casi cualquier tubo trasero.</div></details>
                     <details><summary>¿Cuánto carga?</summary><div class="faq-body">Todos los modelos soportan hasta 80 kg de carga útil. El chasis está reforzado para trabajo intensivo diario sin deformarse.</div></details>
-                    <details><summary>¿Cuánto tarda la entrega?</summary><div class="faq-body">Despachamos en hasta 20 días. En CABA y GBA: 3 a 5 días hábiles, con envío gratis. Al interior: 3 a 7 días — el costo del envío lo coordinamos por WhatsApp según tu localidad antes de cerrar la compra, sin sorpresas.</div></details>
-                    <details><summary>¿Puedo pagar en cuotas?</summary><div class="faq-body">Sí. 3 cuotas sin interés con cualquier tarjeta de crédito. Con MercadoPago llegás hasta 12 cuotas según tu banco. También aceptamos transferencia (coordinamos por WhatsApp).</div></details>
+                    <details><summary>¿Cuánto tarda la entrega?</summary><div class="faq-body">Cada trailer se fabrica a pedido: lo despachamos en hasta 30 días desde que confirmás la compra. En CABA y GBA el envío es gratis y llega en 3 a 5 días hábiles desde el despacho. Al interior tarda de 3 a 7 días, y el costo del envío lo coordinamos por WhatsApp según tu localidad antes de cerrar la compra, sin sorpresas.</div></details>
+                    <details><summary>¿Puedo pagar en cuotas?</summary><div class="faq-body">Directo de fábrica el pago es por transferencia bancaria: así tenés el mejor precio. Si necesitás pagar con tarjeta en cuotas, también los vendemos por Mercado Libre, con las cuotas que te ofrezca Mercado Pago. Escribinos y te pasamos el link.</div></details>
                     <details><summary>¿Es legal andar en bici con trailer?</summary><div class="faq-body">Sí. La Ley Nacional de Tránsito permite transportar carga en bicicleta si el peso no pone en riesgo la estabilidad. Te lo explicamos en <a href="/es-legal-llevar-trailer-en-bicicleta.html" style="color:var(--amber)">esta nota sobre la ley</a>.</div></details>
                     <details><summary>¿Hacen modelos a medida?</summary><div class="faq-body">Sí. Fabricamos a medida con especificaciones particulares. Escribinos por WhatsApp con lo que necesitás y te pasamos presupuesto sin costo. Más info en <a href="/trailer-bicicleta-empresas.html" style="color:var(--amber)">empresas y pedidos a medida</a>.</div></details>
-                    <details><summary>¿Puedo cambiarlo si no era lo que esperaba?</summary><div class="faq-body">Sí. Podés solicitar cambio por otro modelo dentro de los 10 días corridos, sin uso y en su empaque original (el envío de devolución corre por tu cuenta). Si tiene un defecto de fábrica, nos hacemos cargo de todo.</div></details>
+                    <details><summary>¿Puedo devolverlo o cambiarlo?</summary><div class="faq-body">Sí. Tenés 10 días corridos desde que lo recibís para arrepentirte de la compra, sin costo: el envío de vuelta corre por nuestra cuenta y te devolvemos el total. Lo pedís con el <a href="/arrepentimiento.html">botón de arrepentimiento</a> o por WhatsApp. Si preferís, también podés cambiarlo por otro modelo. Y si tiene un defecto de fábrica, lo cubre la garantía de 12 meses. Todo el detalle en <a href="/devoluciones.html">cambios, devoluciones y garantía</a>.</div></details>
                 </div>
             </div>
         </section>
@@ -394,7 +328,7 @@
         <section class="section cta-final">
             <div class="container">
                 <h2>Decidí cuál es tu EcotrailPilar</h2>
-                <p>Stock de todos los modelos, envío gratis en CABA y GBA, y 12 meses de garantía. Te ayudamos a elegir el correcto en un mensaje.</p>
+                <p>Fabricación propia en Pilar, envío gratis en CABA y GBA y 12 meses de garantía. Te ayudamos a elegir el correcto en un mensaje.</p>
                 <a class="btn btn--wa" target="_blank" rel="noopener" href="https://wa.me/5491159484880?text=Hola%20EcotrailPilar%2C%20quiero%20que%20me%20ayuden%20a%20elegir%20el%20tr%C3%A1iler%20correcto%20para%20mi%20uso.">
                     <svg viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.515 5.26l-.999 3.648 3.736-.979z"/></svg>
                     Hablar con EcotrailPilar
@@ -438,14 +372,16 @@
                 <div class="footer-col">
                     <h4>Legal</h4>
                     <ul>
-                        <li><a href="/privacidad.html">Política de Privacidad</a></li>
-                        <li><a href="/terminos.html">Términos y Condiciones</a></li>
-                        <li><a href="/devoluciones.html">Devoluciones</a></li>
+                        <li><a href="/terminos.html">Términos y condiciones</a></li>
+                        <li><a href="/devoluciones.html">Cambios, devoluciones y garantía</a></li>
+                        <li><a href="/privacidad.html">Política de privacidad</a></li>
                     </ul>
+                    <a class="btn-arrep" href="/arrepentimiento.html">Botón de arrepentimiento</a>
                 </div>
             </div>
             <div class="footer-bottom">
                 <p>&copy; <span id="year">2026</span> EcotrailPilar. Hecho en Pilar, Argentina.</p>
+                <p class="consumer">Defensa de las y los Consumidores. Para reclamos <a href="https://www.argentina.gob.ar/produccion/defensadelconsumidor/formulario" target="_blank" rel="noopener">ingrese aquí</a>.</p>
             </div>
         </div>
     </footer>
@@ -466,8 +402,8 @@
     <!-- Schema.org: negocio + sitio + 5 productos (cada uno con su ficha) -->
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "@id": "https://ecotrailpilar.com/#business", "name": "EcotrailPilar", "alternateName": ["Ecotrail Pilar", "EcoTrail Pilar"], "url": "https://ecotrailpilar.com/", "logo": "https://ecotrailpilar.com/assets/images/logo.webp", "image": "https://ecotrailpilar.com/assets/images/tetp.webp", "description": "Fábrica de trailers para bicicleta reforzados en Pilar, Buenos Aires. 100% industria argentina, 80 kg de capacidad y enganche universal. Envío gratis en CABA y Gran Buenos Aires.", "telephone": "+5491159484880", "email": "cmvmicrologistica@gmail.com", "priceRange": "$$", "address": {"@type": "PostalAddress", "addressLocality": "Pilar", "addressRegion": "Buenos Aires", "addressCountry": "AR"}, "areaServed": {"@type": "Country", "name": "Argentina"}, "sameAs": ["https://www.instagram.com/ecotrailpilar/", "https://www.facebook.com/ecotrailpilar", "https://www.youtube.com/@ecotrailpilar", "https://www.tiktok.com/@ecotrail.pilar", "https://www.mercadolibre.com.ar/pagina/cvarela27"]}</script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://ecotrailpilar.com/#website", "name": "EcotrailPilar", "alternateName": ["Ecotrail Pilar"], "url": "https://ecotrailpilar.com/", "inLanguage": "es-AR", "publisher": {"@id": "https://ecotrailpilar.com/#business"}}</script>
-    <script type="application/ld+json">[{"@context": "https://schema.org/", "@type": "Product", "@id": "https://ecotrailpilar.com/trailer-bicicleta-modelo-clasico.html#product", "name": "EcotrailPilar Modelo Clásico", "sku": "ECOTRAIL-CLASICO", "image": "https://ecotrailpilar.com/assets/images/clasico.webp", "description": "El trailer para bicicleta más vendido de EcotrailPilar: caja de 80×60×30 cm, chasis reforzado 20×20 mm, ruedas rodado 20 y 80 kg de carga. Fabricado en Pilar. Envío gratis en CABA y GBA.", "url": "https://ecotrailpilar.com/trailer-bicicleta-modelo-clasico.html", "brand": {"@type": "Brand", "name": "EcotrailPilar"}, "itemCondition": "https://schema.org/NewCondition", "offers": {"@type": "Offer", "price": "504000", "priceCurrency": "ARS", "availability": "https://schema.org/InStock", "url": "https://ecotrailpilar.com/trailer-bicicleta-modelo-clasico.html"}}, {"@context": "https://schema.org/", "@type": "Product", "@id": "https://ecotrailpilar.com/trailer-bicicleta-urbano-clasico.html#product", "name": "EcotrailPilar Urbano Clásico", "sku": "ECOTRAIL-URBANO-CLASICO", "image": "https://ecotrailpilar.com/assets/images/urbano.webp", "description": "Trailer para bicicleta Urbano Clásico: para reparto liviano y compras diarias. Estructura con refuerzo perimetral, ruedas rodado 20 con rodamiento sellado, 80 kg. Fabricado en Pilar.", "url": "https://ecotrailpilar.com/trailer-bicicleta-urbano-clasico.html", "brand": {"@type": "Brand", "name": "EcotrailPilar"}, "itemCondition": "https://schema.org/NewCondition", "offers": {"@type": "Offer", "price": "450000", "priceCurrency": "ARS", "availability": "https://schema.org/InStock", "url": "https://ecotrailpilar.com/trailer-bicicleta-urbano-clasico.html"}}, {"@context": "https://schema.org/", "@type": "Product", "@id": "https://ecotrailpilar.com/trailer-bicicleta-utilitario-enrejado.html#product", "name": "EcotrailPilar Utilitario Enrejado", "sku": "ECOTRAIL-UTILITARIO-ENREJADO", "image": "https://ecotrailpilar.com/assets/images/utilitario.webp", "description": "Trailer para bicicleta con malla de acero soldada para cajas y cargas voluminosas. Chasis reforzado, 80 kg de capacidad y enganche universal. Fabricado en Pilar.", "url": "https://ecotrailpilar.com/trailer-bicicleta-utilitario-enrejado.html", "brand": {"@type": "Brand", "name": "EcotrailPilar"}, "itemCondition": "https://schema.org/NewCondition", "offers": {"@type": "Offer", "price": "549000", "priceCurrency": "ARS", "availability": "https://schema.org/InStock", "url": "https://ecotrailpilar.com/trailer-bicicleta-utilitario-enrejado.html"}}, {"@context": "https://schema.org/", "@type": "Product", "@id": "https://ecotrailpilar.com/trailer-bicicleta-urbano-playo.html#product", "name": "EcotrailPilar Urbano Playo", "sku": "ECOTRAIL-URBANO-PLAYO", "image": "https://ecotrailpilar.com/assets/images/playo.webp", "description": "Trailer para bicicleta de base plana para cajas grandes, mudanzas y cargas irregulares. Centro de gravedad bajo, 80 kg y enganche universal. Fabricado en Pilar.", "url": "https://ecotrailpilar.com/trailer-bicicleta-urbano-playo.html", "brand": {"@type": "Brand", "name": "EcotrailPilar"}, "itemCondition": "https://schema.org/NewCondition", "offers": {"@type": "Offer", "price": "387000", "priceCurrency": "ARS", "availability": "https://schema.org/InStock", "url": "https://ecotrailpilar.com/trailer-bicicleta-urbano-playo.html"}}, {"@context": "https://schema.org/", "@type": "Product", "@id": "https://ecotrailpilar.com/trailer-bicicleta-pescador.html#product", "name": "EcotrailPilar Modelo Pescador", "sku": "ECOTRAIL-PESCADOR", "image": "https://ecotrailpilar.com/assets/images/pescador.webp", "description": "Trailer para bicicleta para pesca y playa: ruedas anchas de baja presión para arena y terrenos blandos, con soportes para cañas. 80 kg y enganche universal. Fabricado en Pilar.", "url": "https://ecotrailpilar.com/trailer-bicicleta-pescador.html", "brand": {"@type": "Brand", "name": "EcotrailPilar"}, "itemCondition": "https://schema.org/NewCondition", "offers": {"@type": "Offer", "price": "522000", "priceCurrency": "ARS", "availability": "https://schema.org/InStock", "url": "https://ecotrailpilar.com/trailer-bicicleta-pescador.html"}}]</script>
+    <script type="application/ld+json">[{"@context": "https://schema.org/", "@type": "Product", "@id": "https://ecotrailpilar.com/trailer-bicicleta-modelo-clasico.html#product", "name": "EcotrailPilar Modelo Clásico", "sku": "ECOTRAIL-CLASICO", "image": "https://ecotrailpilar.com/assets/images/clasico.webp", "description": "El trailer para bicicleta más vendido de EcotrailPilar: caja de 80×60×30 cm, chasis reforzado 20×20 mm, ruedas rodado 20 y 80 kg de carga. Fabricado en Pilar. Envío gratis en CABA y GBA.", "url": "https://ecotrailpilar.com/trailer-bicicleta-modelo-clasico.html", "brand": {"@type": "Brand", "name": "EcotrailPilar"}, "itemCondition": "https://schema.org/NewCondition", "offers": {"@type": "Offer", "price": "504000", "priceCurrency": "ARS", "availability": "https://schema.org/InStock", "hasMerchantReturnPolicy": {"@type": "MerchantReturnPolicy", "applicableCountry": "AR", "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow", "merchantReturnDays": 10, "returnMethod": "https://schema.org/ReturnByMail", "returnFees": "https://schema.org/FreeReturn"}, "url": "https://ecotrailpilar.com/trailer-bicicleta-modelo-clasico.html"}}, {"@context": "https://schema.org/", "@type": "Product", "@id": "https://ecotrailpilar.com/trailer-bicicleta-urbano-clasico.html#product", "name": "EcotrailPilar Urbano Clásico", "sku": "ECOTRAIL-URBANO-CLASICO", "image": "https://ecotrailpilar.com/assets/images/urbano.webp", "description": "Trailer para bicicleta Urbano Clásico: para reparto liviano y compras diarias. Estructura con refuerzo perimetral, ruedas rodado 20 con rodamiento sellado, 80 kg. Fabricado en Pilar.", "url": "https://ecotrailpilar.com/trailer-bicicleta-urbano-clasico.html", "brand": {"@type": "Brand", "name": "EcotrailPilar"}, "itemCondition": "https://schema.org/NewCondition", "offers": {"@type": "Offer", "price": "450000", "priceCurrency": "ARS", "availability": "https://schema.org/InStock", "hasMerchantReturnPolicy": {"@type": "MerchantReturnPolicy", "applicableCountry": "AR", "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow", "merchantReturnDays": 10, "returnMethod": "https://schema.org/ReturnByMail", "returnFees": "https://schema.org/FreeReturn"}, "url": "https://ecotrailpilar.com/trailer-bicicleta-urbano-clasico.html"}}, {"@context": "https://schema.org/", "@type": "Product", "@id": "https://ecotrailpilar.com/trailer-bicicleta-utilitario-enrejado.html#product", "name": "EcotrailPilar Utilitario Enrejado", "sku": "ECOTRAIL-UTILITARIO-ENREJADO", "image": "https://ecotrailpilar.com/assets/images/utilitario.webp", "description": "Trailer para bicicleta con malla de acero soldada para cajas y cargas voluminosas. Chasis reforzado, 80 kg de capacidad y enganche universal. Fabricado en Pilar.", "url": "https://ecotrailpilar.com/trailer-bicicleta-utilitario-enrejado.html", "brand": {"@type": "Brand", "name": "EcotrailPilar"}, "itemCondition": "https://schema.org/NewCondition", "offers": {"@type": "Offer", "price": "549000", "priceCurrency": "ARS", "availability": "https://schema.org/InStock", "hasMerchantReturnPolicy": {"@type": "MerchantReturnPolicy", "applicableCountry": "AR", "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow", "merchantReturnDays": 10, "returnMethod": "https://schema.org/ReturnByMail", "returnFees": "https://schema.org/FreeReturn"}, "url": "https://ecotrailpilar.com/trailer-bicicleta-utilitario-enrejado.html"}}, {"@context": "https://schema.org/", "@type": "Product", "@id": "https://ecotrailpilar.com/trailer-bicicleta-urbano-playo.html#product", "name": "EcotrailPilar Urbano Playo", "sku": "ECOTRAIL-URBANO-PLAYO", "image": "https://ecotrailpilar.com/assets/images/playo.webp", "description": "Trailer para bicicleta de base plana para cajas grandes, mudanzas y cargas irregulares. Centro de gravedad bajo, 80 kg y enganche universal. Fabricado en Pilar.", "url": "https://ecotrailpilar.com/trailer-bicicleta-urbano-playo.html", "brand": {"@type": "Brand", "name": "EcotrailPilar"}, "itemCondition": "https://schema.org/NewCondition", "offers": {"@type": "Offer", "price": "387000", "priceCurrency": "ARS", "availability": "https://schema.org/InStock", "hasMerchantReturnPolicy": {"@type": "MerchantReturnPolicy", "applicableCountry": "AR", "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow", "merchantReturnDays": 10, "returnMethod": "https://schema.org/ReturnByMail", "returnFees": "https://schema.org/FreeReturn"}, "url": "https://ecotrailpilar.com/trailer-bicicleta-urbano-playo.html"}}, {"@context": "https://schema.org/", "@type": "Product", "@id": "https://ecotrailpilar.com/trailer-bicicleta-pescador.html#product", "name": "EcotrailPilar Modelo Pescador", "sku": "ECOTRAIL-PESCADOR", "image": "https://ecotrailpilar.com/assets/images/pescador.webp", "description": "Trailer para bicicleta para pesca y playa: ruedas anchas de baja presión para arena y terrenos blandos, con soportes para cañas. 80 kg y enganche universal. Fabricado en Pilar.", "url": "https://ecotrailpilar.com/trailer-bicicleta-pescador.html", "brand": {"@type": "Brand", "name": "EcotrailPilar"}, "itemCondition": "https://schema.org/NewCondition", "offers": {"@type": "Offer", "price": "522000", "priceCurrency": "ARS", "availability": "https://schema.org/InStock", "hasMerchantReturnPolicy": {"@type": "MerchantReturnPolicy", "applicableCountry": "AR", "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow", "merchantReturnDays": 10, "returnMethod": "https://schema.org/ReturnByMail", "returnFees": "https://schema.org/FreeReturn"}, "url": "https://ecotrailpilar.com/trailer-bicicleta-pescador.html"}}]</script>
 
-    <script src="script.js?v=20261118" defer></script>
+    <script src="/script.js?v=20261202" defer></script>
 </body>
 </html>
