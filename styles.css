@@ -67,7 +67,8 @@ header{position:sticky;top:0;z-index:100;background:rgba(11,12,14,.82);backdrop-
 header.scrolled{border-bottom-color:var(--line);background:rgba(11,12,14,.94)}
 .header-row{display:flex;align-items:center;gap:1.5rem;height:74px}
 .logo{display:flex;align-items:center;gap:.6rem;flex:none}
-.logo img{height:40px;width:40px}
+.logo img{height:54px;width:54px}
+@media(max-width:600px){.logo img{height:46px;width:46px}}
 .logo-word{font-family:'Outfit',system-ui,sans-serif;font-weight:800;font-size:1.22rem;letter-spacing:-.02em;line-height:1;color:var(--text)}
 .logo-word b{color:var(--amber);font-weight:800}
 .nav{display:flex;gap:1.6rem;margin-left:auto;font-size:.95rem}
